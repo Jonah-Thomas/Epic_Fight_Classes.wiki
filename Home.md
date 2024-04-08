@@ -1,1 +1,1 @@
-Welcome to the Epic_Fight_Classes wiki!
+**> * Welcome to the Epic_Fight_Classes wiki!**
